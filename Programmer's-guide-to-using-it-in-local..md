@@ -7,3 +7,6 @@ If you cloned an existing project it's very important to run
 ```
     composer update
 ```
+```
+    php artisan migrate --seed
+```
