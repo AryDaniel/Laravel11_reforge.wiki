@@ -12,7 +12,7 @@ https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/nam
 ## Laravel Naming Guide
 https://medium.com/@laravelprotips/laravel-naming-guide-keeping-things-clear-and-consistent-20dfee3794ba
 
-* Provide technical documentation
+# Provide technical documentation
 ![](https://www.sohamkamani.com/how-to-write-good-documentation/summary.svg)
 ![](https://cdn.prod.website-files.com/5fda3048302e579473bfb454/6373c88500a604242e9d0fb1_6308d61d615e60ae037cd180_0.webp)
 
