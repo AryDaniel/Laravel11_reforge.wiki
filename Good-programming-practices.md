@@ -1,4 +1,3 @@
-#
 # Write Clean
 ## Readable Code
 ## Descriptive Commit Messages / Version Control
