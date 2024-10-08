@@ -9,12 +9,13 @@ https://github.com/redhwannacef/youtube-tutorials/tree/main/how-to-document-your
 ### Descriptive Commit Messages / Version Control
 ![Descriptive Commit Messages](https://cdn.hashnode.com/res/hashnode/image/upload/v1577374984862/Q7QGKgtEB.png?auto=compress,format&format=webp)
 ![Flow commits](https://i0.wp.com/lanziani.com/slides/gitflow/images/gitflow_1.png)
-https://platzi.com/discusiones/1557-git-github/110443-alguien-me-puede-sugerir-un-esquema-de-manejo-de-versiones-que-criterios-utilizan-para-la-numeracion-de-las-mismas-ej-v13478/
 
-### Naming Git Branches / Version Control
+### Naming Git Branches
 https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/naming-git-branches/
 ![example naming branch](https://miro.medium.com/v2/resize:fit:1400/1*VZTpVJk4oDW8rx2YcR5GJw.png)
 
+### Version Control
+https://platzi.com/discusiones/1557-git-github/110443-alguien-me-puede-sugerir-un-esquema-de-manejo-de-versiones-que-criterios-utilizan-para-la-numeracion-de-las-mismas-ej-v13478/
 
 ## Follow a Consistent Coding Style
 ### Laravel Naming Guide
