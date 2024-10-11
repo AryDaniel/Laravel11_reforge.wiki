@@ -1,1 +1,1 @@
-#Laravel ORM
+#Laravel Eloquent ORM (Object Relational Mapper)
