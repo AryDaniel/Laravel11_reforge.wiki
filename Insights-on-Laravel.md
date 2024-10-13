@@ -7,3 +7,6 @@ https://laravel.com/docs/11.x/eloquent#query-scopes
 
 ## Global Scope
 https://laravel.com/docs/11.x/eloquent#global-scopes
+
+# Migrations
+https://laravel.com/docs/11.x/migrations#column-method-foreignIdFor
