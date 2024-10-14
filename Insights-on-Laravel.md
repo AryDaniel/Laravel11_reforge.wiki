@@ -1,12 +1,17 @@
 # Laravel Eloquent ORM (Object Relational Mapper)
-## Soft Deleting
+
+## Getting Started
+### Soft Deleting
 https://laravel.com/docs/11.x/eloquent#soft-deleting
 
-## Query Scope
+### Query Scope
 https://laravel.com/docs/11.x/eloquent#query-scopes
 
-## Global Scope
+### Global Scope
 https://laravel.com/docs/11.x/eloquent#global-scopes
 
-# Migrations
+# DB
+
+## Migrations
+###  [Columns](https://laravel.com/docs/11.x/migrations#columns)
 https://laravel.com/docs/11.x/migrations#column-method-foreignIdFor
