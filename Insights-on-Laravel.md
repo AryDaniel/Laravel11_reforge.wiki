@@ -11,7 +11,11 @@ https://laravel.com/docs/11.x/eloquent#global-scopes
 
 ## Eloquent: Relationships
 https://laravel.com/docs/11.x/eloquent-relationships
+### [Many to Many Relationships](https://laravel.com/docs/11.x/eloquent-relationships#many-to-many)
+* The table is derived from the alphabetical order of the related model names
 
+* The first argument passed to the hasManyThrough method is the name of the final model we wish to access, while the second argument is the name of the intermediate model.
+https://laravel.com/docs/11.x/eloquent-relationships#many-to-many
 # DB
 ## Migrations
 ###  [Columns](https://laravel.com/docs/11.x/migrations#columns)
