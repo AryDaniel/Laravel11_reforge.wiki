@@ -4,7 +4,7 @@
 ```
 Copy and paste the `.env.example` file and rename it to `.env`
 
-Install PHP on your system.
+Install PHP 8.3.x on your system.
 
 If you cloned an existing project it's very important to run
 ```
