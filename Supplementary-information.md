@@ -11,3 +11,11 @@
 
 ## Scrum 
 ![](https://miro.medium.com/v2/resize:fit:1400/1*e1UuaThtsV0qp28aln0DMw.jpeg)
+
+# Programming Architecture
+## MVC
+![](https://developer.mozilla.org/es/docs/Glossary/MVC/model-view-controller-light-blue.png)
+## Onion
+![](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
+## SOLID 
+![](https://miro.medium.com/v2/resize:fit:800/1*GZkTgSwq37oVfJjHB0pCgg.jpeg)
