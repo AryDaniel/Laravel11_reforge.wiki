@@ -28,6 +28,7 @@ Is used to describe the efficiency and behavior of algorithms, especially as inp
 * Machine Independent (# of steps to completion)
 * `n` it's just the amount of data
 ![s_2D428973624E7FC84C7D69D11421DE762BEA6B6F3361231FCDCAE0425D14526F_1664885448372_Untitled drawio+17 (2)](https://github.com/user-attachments/assets/de83ce33-939a-4bbb-b241-2bfcdcdb66f9)
+![2do](https://www.stackbash.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbig-o-complexity-chart.9d85e81b.png&w=1200&q=75)
 
 **O(1) = constant time**
 - random access of an element in an array
