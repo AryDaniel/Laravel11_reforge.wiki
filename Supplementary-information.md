@@ -19,3 +19,39 @@
 ![](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
 ## SOLID 
 ![](https://miro.medium.com/v2/resize:fit:800/1*GZkTgSwq37oVfJjHB0pCgg.jpeg)
+
+# Asymptotic Notation
+Is used to describe the efficiency and behavior of algorithms, especially as input sizes grow very large.
+## Big-O Notation (O)
+[Learn Big O notation](https://youtu.be/XMUe3zFhM5c?si=zbjpSlCZL9HSAlXn)
+* Describes the upper bound of an algorithm's growth rate, giving an estimate of the worst-case scenario.
+* Machine Independent (# of steps to completion)
+* `n` it's just the amount of data
+![s_2D428973624E7FC84C7D69D11421DE762BEA6B6F3361231FCDCAE0425D14526F_1664885448372_Untitled drawio+17 (2)](https://github.com/user-attachments/assets/de83ce33-939a-4bbb-b241-2bfcdcdb66f9)
+
+**O(1) = constant time**
+- random access of an element in an array
+- inserting at the beginning of a linked list
+
+**O(log n) = logarithmic time**
+- binary search
+
+**O(n) = linear time**
+- looping through elements in an array
+- searching through a linked list
+
+**O(n log n) = quasilinear time**
+- quicksort
+- mergesort
+- heapsort
+
+**O(n^2) = quadratic time**
+- insertion sort
+- selection sort
+- bubblesort
+
+## Others Notations
+Big-Omega Notation (Ω): Describes the lower bound, giving a sense of the best-case scenario.
+Big-Theta Notation (Θ): Describes the tight bound, which gives a precise growth rate when the algorithm's performance is the same in the best, worst, and average cases.
+Little-o Notation (o): Describes a growth rate that is strictly smaller than Big-O, where an algorithm grows slower than another as input size grows.
+Little-omega Notation (ω): Describes a growth rate that is strictly faster than Big-Omega, meaning it grows faster than a certain function.
