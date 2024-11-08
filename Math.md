@@ -36,7 +36,9 @@ Theory which tell how much time and memory and algorithm should use
 
 # Statistics
 Mean 
+
 Median 
+
 Mode
 
 `Standard deviation`, `bias`, `variable`, `bayes theorem`, `distribution`
@@ -52,6 +54,8 @@ A statistical method used for classification tasks. It models a sigmoidal (S-sha
 `Graphics`, `Deep Learning`, `Cryptography`
 
 Scalar 
+
 vector -> Col Vector
+
 Matrix -> Scaling Matrix 
 
