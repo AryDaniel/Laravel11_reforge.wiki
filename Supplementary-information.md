@@ -56,3 +56,5 @@ Big-Omega Notation (Ω): Describes the lower bound, giving a sense of the best-c
 Big-Theta Notation (Θ): Describes the tight bound, which gives a precise growth rate when the algorithm's performance is the same in the best, worst, and average cases.
 Little-o Notation (o): Describes a growth rate that is strictly smaller than Big-O, where an algorithm grows slower than another as input size grows.
 Little-omega Notation (ω): Describes a growth rate that is strictly faster than Big-Omega, meaning it grows faster than a certain function.
+
+# (CSRF) cross site request forgery
