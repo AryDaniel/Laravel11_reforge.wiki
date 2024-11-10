@@ -24,6 +24,11 @@ https://laravel.com/docs/11.x/migrations#column-method-foreignIdFor
 ## N+1 Problem & Eager Loading
 https://laravel-news.com/laravel-n1-query-problems
 
+#Forms 
+## (CSRF) cross site request forgery
+https://laravel.com/docs/11.x/csrf
+
 # package to integrate
 ## Debugbar for Laravel
 [barryvdh / laravel-debugbar](https://github.com/barryvdh/laravel-debugbar?tab=readme-ov-file)
+
