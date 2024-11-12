@@ -1,5 +1,9 @@
+# The basics
+## Binding
+https://laravel.com/docs/11.x/routing#route-model-binding
+
 # Laravel Eloquent ORM (Object Relational Mapper)
-## Getting Started
+## Getting Started 
 ### Soft Deleting
 https://laravel.com/docs/11.x/eloquent#soft-deleting
 
