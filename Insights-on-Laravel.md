@@ -1,5 +1,6 @@
 # The basics
-## Binding
+## CRUD (Create, Read, Update, Delete)
+### Binding
 https://laravel.com/docs/11.x/routing#route-model-binding
 
 # Laravel Eloquent ORM (Object Relational Mapper)
