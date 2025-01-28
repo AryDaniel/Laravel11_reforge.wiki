@@ -1,5 +1,7 @@
-# [HTTP.CAT](https://http.cat/)
-![image](https://github.com/user-attachments/assets/8c51d86e-d69b-4671-afbe-5dc7dcc4c778)
+# STATUS CODE
+https://http.cat/
+
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
 
 # MARKDOWN
 [MARKDOWN](https://www.markdownguide.org/basic-syntax/)
