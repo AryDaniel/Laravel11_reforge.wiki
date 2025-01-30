@@ -13,6 +13,10 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
 ![DevOps LifeCycle](https://media.licdn.com/dms/image/D4D12AQFnDsYOdjj7pg/article-cover_image-shrink_600_2000/0/1711051087573?e=2147483647&v=beta&t=X84jAqyUeRv8bWCv5RE_55QW6YWTRinfzlbnr2hRmkg)
 
 # Methodologies
+## Lean
+![image](https://github.com/user-attachments/assets/fddd3e6e-a7d7-48e2-afe5-4a2e9ca14b82)
+
+
 ## Agile
 ![](https://media.licdn.com/dms/image/D4D12AQEEnpTb9Br1Rw/article-cover_image-shrink_720_1280/0/1705563632162?e=2147483647&v=beta&t=FPSKmkbtL8OAkOGPY2K0HmJ9hgBESl-auW5dYyeOQaI)
 
